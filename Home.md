@@ -4,10 +4,10 @@ Welcome to the DisApplication wiki!
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>大师圈</title>
+
 </head>
 <body>
-<h1 style="font-size:40pt">iOS应用OTA安装<h1/>
+<h1 style="font-size:40pt">大师圈iOS应用安装<h1/>
 <h1 style="font-size:40pt">
 <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/ioscn/DisApplication/main/plist/info.plist">Iphone Download</a>
 <!-- 
